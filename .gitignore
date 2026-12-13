@@ -1,0 +1,22 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+**/data/*.sqlite
+**/data/*.sqlite-*
+*.log
+
+# Local environment and secrets
+!.env.example
+.env.local
+.env.*.local
+
+# Editor and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+*.tsbuildinfo

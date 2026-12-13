@@ -1,0 +1,6 @@
+{
+  "status": "PENDING_NO_API_KEY",
+  "model": "gemini-3.8-flash",
+  "liveCalls": 0,
+  "message": "No Gemini API key was available; no external request was made."
+}

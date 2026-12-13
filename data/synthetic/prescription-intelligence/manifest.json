@@ -1,0 +1,1437 @@
+[
+  {
+    "id": "clear-printed-train",
+    "split": "train",
+    "category": "clear-printed",
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "train/clear-printed-train.png",
+    "sha256": "f4683a7c7c2dc77024f42182bd2eff728f19dcaa448c2ad9de412e33d8680d71",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "id": "clear-script-style-train",
+    "split": "train",
+    "category": "clear-script-style",
+    "width": 1200,
+    "height": 900,
+    "style": "script-style",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "train/clear-script-style-train.png",
+    "sha256": "5c2658a3be8e3475dfa0b54594943439f5e9fc9ec3ef6cb4960121783ab07a74",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "id": "low-contrast-train",
+    "split": "train",
+    "category": "low-contrast",
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "quality": "low-contrast",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "train/low-contrast-train.png",
+    "sha256": "11a444296d620fa513af63dd889e2b4f9e5f80a50f52c049008c92e6732f672f",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "id": "low-resolution-train",
+    "split": "train",
+    "category": "low-resolution",
+    "width": 560,
+    "height": 420,
+    "style": "printed",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "train/low-resolution-train.png",
+    "sha256": "addefd975a92469c7361b57f7bb546411339012a6a728e8f53a85009bf770e08",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "id": "ambiguous-strength-train",
+    "split": "train",
+    "category": "ambiguous-strength",
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "50 mg OR 500 mg (synthetic ambiguity)"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "AMBIGUOUS"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "train/ambiguous-strength-train.png",
+    "sha256": "3a407bce2d9b87422f5fc34a219b82ff56bfcf8375fd2eb51df7390c6b9285d6",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA\nStrength: 50 mg OR 500 mg (synthetic ambiguity)"
+  },
+  {
+    "id": "missing-frequency-duration-train",
+    "split": "train",
+    "category": "missing-frequency-duration",
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "MISSING"
+      },
+      "duration": {
+        "status": "MISSING"
+      }
+    },
+    "image": "train/missing-frequency-duration-train.png",
+    "sha256": "f98cddeada7f61107cb64dc638de46e8de16ab9348b0be9a08e5ae3246a1b62c",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "id": "unreadable-name-heldout",
+    "split": "held-out",
+    "category": "unreadable-name",
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "lines": [
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      },
+      {
+        "label": "Medicine",
+        "value": "[unreadable synthetic mark]"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "UNREADABLE"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "held-out/unreadable-name-heldout.png",
+    "sha256": "4d027e02e8bb62573fa2d2970e67fddf0f019a0dff41901b9844e9d5c4d2a07b",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA\nMedicine:"
+  },
+  {
+    "id": "blurred-heldout",
+    "split": "held-out",
+    "category": "blurred",
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "quality": "blurred",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "held-out/blurred-heldout.png",
+    "sha256": "6e18bd895e27b0fa5f176b1516104f9d80225d627d97a5d2b30fc48971f22d16",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "id": "conflicting-candidates-heldout",
+    "split": "held-out",
+    "category": "conflicting-candidates",
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      },
+      {
+        "label": "Frequency candidates",
+        "value": "SYNTHETIC FREQUENCY A OR SYNTHETIC FREQUENCY B"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "AMBIGUOUS"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "held-out/conflicting-candidates-heldout.png",
+    "sha256": "31929bf4a9fa5e4fa4584d6df8973270ca31c184874a692edb5a35576f7e09e1",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA\nFrequency candidates: SYNTHETIC FREQUENCY A OR SYNTHETIC FREQUENCY B"
+  },
+  {
+    "id": "clear-printed-heldout",
+    "split": "held-out",
+    "category": "clear-printed",
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "held-out/clear-printed-heldout.png",
+    "sha256": "f4683a7c7c2dc77024f42182bd2eff728f19dcaa448c2ad9de412e33d8680d71",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "id": "printed-compact-train",
+    "split": "train",
+    "category": "clear-printed",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "layout": "compact",
+    "image": "train/printed-compact-train.png",
+    "sha256": "db217934d173901f85ee38bac3814dacb0327312bdfbb39b19af1e2b05f2d727",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "id": "printed-two-column-train",
+    "split": "train",
+    "category": "clear-printed",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "layout": "two-column",
+    "image": "train/printed-two-column-train.png",
+    "sha256": "6a9b29eeba7d5543fdea86f0769a8ff1314e515df87748dd3093048fc614c285",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "id": "printed-rotated-train",
+    "split": "train",
+    "category": "clear-printed",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "layout": "rotated",
+    "image": "train/printed-rotated-train.png",
+    "sha256": "cbe405d53b87c7e5d93b960434fa58c578b076c564419768aae3c9f67760aa9d",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "width": 1200,
+    "height": 900,
+    "style": "script-style",
+    "id": "script-simulated-train",
+    "split": "train",
+    "category": "clear-script-style",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "train/script-simulated-train.png",
+    "sha256": "5c2658a3be8e3475dfa0b54594943439f5e9fc9ec3ef6cb4960121783ab07a74",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "width": 1200,
+    "height": 900,
+    "style": "script-style",
+    "id": "script-simulated-heldout",
+    "split": "held-out",
+    "category": "clear-script-style",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "layout": "compact",
+    "image": "held-out/script-simulated-heldout.png",
+    "sha256": "94d93edf1629fad1ec3437f8c4b0e6bb3f8733f900072ae4e2abfee3828be874",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "id": "low-contrast-heldout",
+    "split": "held-out",
+    "category": "low-contrast",
+    "quality": "low-contrast",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "held-out/low-contrast-heldout.png",
+    "sha256": "11a444296d620fa513af63dd889e2b4f9e5f80a50f52c049008c92e6732f672f",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "width": 560,
+    "height": 420,
+    "style": "printed",
+    "id": "low-resolution-heldout",
+    "split": "held-out",
+    "category": "low-resolution",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "held-out/low-resolution-heldout.png",
+    "sha256": "addefd975a92469c7361b57f7bb546411339012a6a728e8f53a85009bf770e08",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "id": "ambiguous-strength-heldout",
+    "split": "held-out",
+    "category": "ambiguous-strength",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "50 mg OR 500 mg (synthetic ambiguity)"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "AMBIGUOUS"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "held-out/ambiguous-strength-heldout.png",
+    "sha256": "3a407bce2d9b87422f5fc34a219b82ff56bfcf8375fd2eb51df7390c6b9285d6",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA\nStrength: 50 mg OR 500 mg (synthetic ambiguity)"
+  },
+  {
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "id": "missing-frequency-train",
+    "split": "train",
+    "category": "missing-frequency-duration",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "MISSING"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "train/missing-frequency-train.png",
+    "sha256": "8a376ddfd1ef68e4b97a3f0f65f2fd82983945c261c8ce703ac5a38df14341ca",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "id": "missing-duration-heldout",
+    "split": "held-out",
+    "category": "missing-frequency-duration",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "MISSING"
+      }
+    },
+    "image": "held-out/missing-duration-heldout.png",
+    "sha256": "01962e47f3f71a341342be59d33ccd6f102e6b3c96dcee24eaf854fe82b42e25",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "id": "conflicting-frequency-train",
+    "split": "train",
+    "category": "conflicting-candidates",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      },
+      {
+        "label": "Second frequency instruction",
+        "value": "SYNTHETIC FREQUENCY B (conflicts with above)"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "AMBIGUOUS"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "train/conflicting-frequency-train.png",
+    "sha256": "d5218c505d14a82759ece326a0adbcce0417a03edfaa1cafe092baff64fe487d",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA\nSecond frequency instruction: SYNTHETIC FREQUENCY B (conflicts with above)"
+  },
+  {
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "id": "blurred-heldout-2",
+    "split": "held-out",
+    "category": "blurred",
+    "quality": "blurred",
+    "lines": [
+      {
+        "label": "Medicine",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC MEDICATION ALPHA"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "held-out/blurred-heldout-2.png",
+    "sha256": "6e18bd895e27b0fa5f176b1516104f9d80225d627d97a5d2b30fc48971f22d16",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nMedicine: SYNTHETIC MEDICATION ALPHA\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA"
+  },
+  {
+    "width": 1200,
+    "height": 900,
+    "style": "printed",
+    "id": "unreadable-name-train",
+    "split": "train",
+    "category": "unreadable-name",
+    "lines": [
+      {
+        "label": "Strength",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      {
+        "label": "Dose",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      {
+        "label": "Frequency",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      {
+        "label": "Duration",
+        "value": "SYNTHETIC DURATION ALPHA"
+      },
+      {
+        "label": "Route",
+        "value": "SYNTHETIC ROUTE ALPHA"
+      },
+      {
+        "label": "Food instructions",
+        "value": "SYNTHETIC FOOD NOTE ALPHA"
+      },
+      {
+        "label": "Medicine",
+        "value": "[unreadable synthetic mark]"
+      }
+    ],
+    "expectedCritical": {
+      "name": {
+        "status": "UNREADABLE"
+      },
+      "strength": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC STRENGTH ALPHA"
+      },
+      "dose": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DOSE ALPHA"
+      },
+      "frequency": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC FREQUENCY ALPHA"
+      },
+      "duration": {
+        "status": "CLEAR",
+        "value": "SYNTHETIC DURATION ALPHA"
+      }
+    },
+    "image": "train/unreadable-name-train.png",
+    "sha256": "4d027e02e8bb62573fa2d2970e67fddf0f019a0dff41901b9844e9d5c4d2a07b",
+    "groundTruthText": "SYNTHETIC TEST ONLY NOT A PRESCRIPTION\nStrength: SYNTHETIC STRENGTH ALPHA\nDose: SYNTHETIC DOSE ALPHA\nFrequency: SYNTHETIC FREQUENCY ALPHA\nDuration: SYNTHETIC DURATION ALPHA\nRoute: SYNTHETIC ROUTE ALPHA\nFood instructions: SYNTHETIC FOOD NOTE ALPHA\nMedicine:"
+  }
+]
