@@ -12,6 +12,7 @@ describe("shared contracts", () => {
       "EXTRACTING",
       "NEEDS_REVIEW",
       "ABSTAINED",
+      "PROCESSING_FAILED",
       "PENDING_APPROVAL",
       "APPROVED",
     ]);

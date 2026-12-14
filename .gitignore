@@ -6,6 +6,7 @@ coverage/
 !.env.example
 **/data/*.sqlite
 **/data/*.sqlite-*
+data/prescription-images/
 *.log
 
 # Local environment and secrets

@@ -79,7 +79,7 @@ describe("prescription upload and review workflow", () => {
       "server",
     );
     expect(uploadErrorMessage("PRESCRIPTION_PROCESSING_FAILED")).toContain(
-      "No extraction",
+      "retry is available",
     );
     expect(uploadErrorMessage("unknown")).toContain("unavailable");
   });

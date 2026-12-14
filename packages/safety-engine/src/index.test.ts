@@ -73,6 +73,29 @@ describe("MEDORA deterministic safety engine", () => {
     }
   });
 
+  it("accepts explicit prescriber provenance as traceability without inventing OCR sources", () => {
+    const extraction = completeSyntheticExtraction();
+    const strength = firstMedication(extraction).strength;
+    strength.sources = [];
+    strength.provenance = {
+      kind: "PRESCRIBER_CONFIRMED",
+      clarificationId: "5f074f55-9de5-4c1c-97b0-2d26b03e58a5",
+      actorId: "demo:synthetic-prescriber",
+      identityMode: "SIMULATED",
+      referenceStatus: "UNVERIFIED_REFERENCE",
+      timestamp: new Date(0).toISOString(),
+      evidenceType: "PRESCRIBER_CONFIRMATION",
+    };
+
+    const result = validatePrescription(extraction);
+    expect(result.overallStatus).toBe("READY_FOR_REVIEW");
+    expect(result.flaggedFields).toEqual([]);
+    expect(result.extraction?.medications[0]?.strength.sources).toEqual([]);
+    expect(result.extraction?.medications[0]?.strength.provenance?.kind).toBe(
+      "PRESCRIBER_CONFIRMED",
+    );
+  });
+
   it.each(["UNCERTAIN", "UNREADABLE", "AMBIGUOUS"] as const)(
     "never allows critical %s uncertainty to become schedule-ready",
     (uncertainty) => {

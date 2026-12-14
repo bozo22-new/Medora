@@ -16,13 +16,13 @@ export interface PrescriptionPipelineResult {
 export async function processPrescriptionImage(input: {
   image: Uint8Array;
   mimeType: string;
+  imageQuality?: ImageQualityReport;
   ocrProvider: OcrProvider;
   geminiProvider: GeminiProvider;
 }): Promise<PrescriptionPipelineResult> {
-  const imageQuality = await inspectPrescriptionImage(
-    input.image,
-    input.mimeType,
-  );
+  const imageQuality =
+    input.imageQuality ??
+    (await inspectPrescriptionImage(input.image, input.mimeType));
   const ocr = await input.ocrProvider.extractText({
     image: input.image,
     mimeType: input.mimeType,

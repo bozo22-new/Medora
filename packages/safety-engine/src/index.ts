@@ -174,6 +174,7 @@ export function validatePrescription(
       uncertainty: string;
       sources: SourceReference[];
       alternatives?: string[] | undefined;
+      provenance?: PrescriptionExtraction["medications"][number]["name"]["provenance"];
     },
     reasonCode: ReasonCode,
     critical: boolean,
@@ -197,6 +198,7 @@ export function validatePrescription(
       uncertainty: string;
       sources: SourceReference[];
       alternatives?: string[] | undefined;
+      provenance?: PrescriptionExtraction["medications"][number]["name"]["provenance"];
     },
     required: boolean,
   ) => {
@@ -239,7 +241,9 @@ export function validatePrescription(
 
     if (
       (isPresent(field.value) || alternativeValues.length > 0) &&
-      field.sources.length === 0
+      field.sources.length === 0 &&
+      field.provenance?.kind !== "PRESCRIBER_CONFIRMED" &&
+      field.provenance?.kind !== "PRESCRIBER_CORRECTED"
     ) {
       addFlag(path, field, "SOURCE_REFERENCE_MISSING", critical);
     }

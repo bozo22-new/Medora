@@ -260,6 +260,7 @@ export class GeminiExtractionProvider implements GeminiProvider {
         confidence: field.confidence,
         uncertainty: field.uncertainty,
         sources,
+        provenance: { kind: "GEMINI_EXTRACTED" as const },
         ...(field.alternatives.length > 0
           ? { alternatives: field.alternatives }
           : {}),

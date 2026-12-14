@@ -2,7 +2,11 @@ import type { SourceReference } from "@medora/contracts";
 
 export const MAX_UPLOAD_BYTES = 8 * 1024 * 1024;
 export type UiProcessingState =
-  "UPLOADED" | "EXTRACTING" | "NEEDS_REVIEW" | "ABSTAINED";
+  | "UPLOADED"
+  | "EXTRACTING"
+  | "NEEDS_REVIEW"
+  | "ABSTAINED"
+  | "PROCESSING_FAILED";
 
 export function validateUpload(
   file: Pick<File, "type" | "size">,
@@ -31,7 +35,7 @@ export function uploadErrorMessage(code?: string): string {
     SYNTHETIC_FIXTURES_NOT_GENERATED:
       "Generate the synthetic fixture set before processing.",
     PRESCRIPTION_PROCESSING_FAILED:
-      "Processing failed. No extraction was returned; try again with a fixture image.",
+      "Processing failed. The accepted synthetic image was saved; retry is available for this record.",
     IMAGE_TOO_LARGE: "This image exceeds the 8 MB limit.",
     INVALID_IMAGE_UPLOAD:
       "The upload could not be read. Choose a PNG or JPEG image.",
